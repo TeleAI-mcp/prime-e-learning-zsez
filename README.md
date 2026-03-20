@@ -1,2 +1,3 @@
-# prime-e-learning-zsez
-Automated issue comment bot repository
+# Prime E Learning Zsez
+
+Automated issue comment bot repository.
